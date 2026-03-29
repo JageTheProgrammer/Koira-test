@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Koiran ruokinta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🐶 Koirasivusto</div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Etusivu</a></li>
+            <li><a href="rodut.html">Rodut</a></li>
+            <li><a href="hoito.html">Hoito</a></li>
+            <li><a href="ruoka.html">Ruoka</a></li>
+            <li><a href="yhteys.html">Yhteys</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section class="content">
+
+            <h1 class="center">Koiran ruokinta</h1>
+
+            <p class="center intro">
+                Oikea ravinto pitää koiran terveenä ja energisenä.
+            </p>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Perusruoka</h3>
+                    <p>Laadukas kuivaruoka tai märkäruoka on tärkeä osa päivittäistä ruokintaa.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Vesi</h3>
+                    <p>Raikasta vettä tulee olla aina saatavilla.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Herkut</h3>
+                    <p>Herkkuja voi antaa, mutta kohtuudella.</p>
+                </div>
+
+            </div>
+
+            <div class="info-box">
+                <h3>Muista</h3>
+                <ul>
+                    <li>Älä anna suklaata ❌</li>
+                    <li>Vältä liikaa rasvaa ❌</li>
+                    <li>Pidä ruokinta säännöllisenä ✅</li>
+                </ul>
+            </div>
+
+        </section>
+    </div>
+    <script>
+        const toggle = document.getElementById("menu-toggle");
+        const nav = document.getElementById("nav-links");
+
+        toggle.addEventListener("click", () => {
+            nav.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

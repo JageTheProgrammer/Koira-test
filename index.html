@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etusivu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🐶 Koirasivusto</div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Etusivu</a></li>
+            <li><a href="rodut.html">Rodut</a></li>
+            <li><a href="hoito.html">Hoito</a></li>
+            <li><a href="ruoka.html">Ruoka</a></li>
+            <li><a href="yhteys.html">Yhteys</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Koirien Elämää</h1>
+        <p>Hei, minä olen Niina Markkanen! Ja Tervetuloa koiramaailmaan!</p>
+    </header>
+
+    <div class="container">
+        <section class="content">
+
+            <h2 class="center">Tervetuloa koiramaailmaan 🐾</h2>
+
+            <p class="center intro">
+                Koirat ovat uskollisia kumppaneita, jotka tuovat iloa, turvaa ja energiaa arkeen.
+                Täällä opit kaiken tärkeän koirista helposti ja selkeästi!
+            </p>
+
+            <!-- INFO KORTIT -->
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>🐕 Koirarodut</h3>
+                    <p>
+                        Tutustu suosituimpiin koirarotuihin ja niiden ominaisuuksiin.
+                        Jokaisella rodulla on oma luonteensa!
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🛁 Hoito</h3>
+                    <p>
+                        Opi miten pidät koirasi terveenä ja hyvinvoivana arjessa.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🍖 Ruokinta</h3>
+                    <p>
+                        Hyvä ravinto on tärkeää koiran elämänlaadulle ja terveydelle.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- LISTA -->
+            <div class="info-box">
+                <h3>Miksi koira on paras ystävä? ❤️</h3>
+                <ul>
+                    <li>🏃 Lisää liikuntaa ja aktiivisuutta</li>
+                    <li>😊 Parantaa mielialaa</li>
+                    <li>👨‍👩‍👧 Sopii koko perheelle</li>
+                    <li>🐾 Uskollinen kumppani</li>
+                </ul>
+            </div>
+
+            <!-- CTA -->
+            <div class="cta">
+                <h3>Valmis oppimaan lisää?</h3>
+                <p>Tutustu koirarotuihin ja löydä oma suosikkisi!</p>
+                <a href="rodut.html" class="btn">Katso rodut →</a>
+            </div>
+
+        </section>
+    </div>
+    <script>
+        const toggle = document.getElementById("menu-toggle");
+        const nav = document.getElementById("nav-links");
+
+        toggle.addEventListener("click", () => {
+            nav.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

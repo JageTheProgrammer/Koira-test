@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Koiran hoito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🐶 Koirasivusto</div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Etusivu</a></li>
+            <li><a href="rodut.html">Rodut</a></li>
+            <li><a href="hoito.html">Hoito</a></li>
+            <li><a href="ruoka.html">Ruoka</a></li>
+            <li><a href="yhteys.html">Yhteys</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <section class="content">
+
+            <h1 class="center">Koiran hoito</h1>
+
+            <p class="center intro">
+                Hyvä hoito takaa koiralle pitkän ja onnellisen elämän.
+            </p>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Liikunta</h3>
+                    <p>Päivittäiset lenkit pitävät koiran kunnossa.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Hygienia</h3>
+                    <p>Turkin harjaus ja pesu ovat tärkeitä.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Terveys</h3>
+                    <p>Säännölliset eläinlääkärikäynnit ovat välttämättömiä.</p>
+                </div>
+
+            </div>
+
+            <div class="info-box">
+                <h3>Vinkki</h3>
+                <p>
+                    Koirat rakastavat rutiineja — pidä ruokinta, ulkoilu ja lepo samassa rytmissä.
+                </p>
+            </div>
+
+        </section>
+    </div>
+    <script>
+        const toggle = document.getElementById("menu-toggle");
+        const nav = document.getElementById("nav-links");
+
+        toggle.addEventListener("click", () => {
+            nav.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>
